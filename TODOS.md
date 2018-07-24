@@ -1,8 +1,11 @@
 ## TODOS:
+* handle notification action and show full text for notification
+* rewrite navigation (using history with push state)
+* deploy
 * handle `onsubscriptionchange`
-* setup logging
 * ensure always new service worker is installed
 * handle any error in app gracefully (suggest refresh or manually refresh as a last resort)
+* add favicon
 
 
 ### minor
