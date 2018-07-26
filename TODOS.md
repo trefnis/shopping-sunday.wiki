@@ -7,8 +7,11 @@
 * handle any error in app gracefully (suggest refresh or manually refresh as a last resort)
 * ~add favicon~
 * improve security with helmet
-* prerender vue on server
+* ~prerender vue on server~ - won't do
 * update README
+* rewrite to react
+* closest event (sunday/holiday) view
+* calendar view
 
 
 ### minor
