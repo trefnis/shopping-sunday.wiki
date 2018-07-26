@@ -1,6 +1,6 @@
 ## TODOS:
-* handle notification action and show full text for notification
-* rewrite navigation (using history with push state)
+* ~handle notification action and show full text for notification~
+* ~rewrite navigation (using history with push state)~
 * deploy
 * clean stale or failing devices/reminders (and track them first)
 * ~ensure always new service worker is installed~
@@ -14,3 +14,6 @@
 * move save button down
 * handle `pushsubscriptionchange`
 * remove device on unsubscribe
+
+### future/optional
+* rewrite to react
